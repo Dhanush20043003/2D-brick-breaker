@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width,
+                   initial-scale=1.0">
+    <link rel="stylesheet" 
+          href="style.css">
+          
+
+</head>
+
+<body>
+    
+    <div id="startScreen">
+        <h2 id="gameTitle" class="shining-text">2D Brick Breaker Game!</h2>
+        <label for="playerName" class="gamer-text">
+            Enter your name to play
+        </label>
+        
+        
+        <input type="text" 
+               id="playerName" 
+               placeholder="Your Name">
+        <button id="startButton">
+            Start Game
+        </button>
+    </div>
+
+    <div id="gameScreen" 
+         style="display: none;">
+        <canvas id="canvas"></canvas>
+        <canvas id="canvas1"></canvas>
+        <div style="display:inline">
+            <h2 style="text-align:center" 
+                id="curr_score">
+                YOUR SCORE:
+            </h2>
+            <h2 style="text-align:center" 
+                id="high_score">
+                HIGH SCORE:
+            </h2>
+        </div>
+    </div>
+    <div id="settings">
+        <button id="settings-btn">Settings</button>
+        <div id="settings-menu" class="hidden">
+
+            <button id="pause-btn">Pause</button>
+        </div>
+    </div>
+    <!-- Help Button --> <button class="help-button" onclick="showInstructions()">Help</button> <!-- Instructions Popup --> <div class="instructions-popup" id="instructions-popup"> <div class="instructions-content"> <span class="close-button" onclick="closeInstructions()">&times;</span> <p>1.Slide right and left or move right and left to move the paddle.
+    </p><p>2.Each bricks gives you one point when you Break</p><p>3.aim the ball to the brick and hit once with two shots for more points</p> <img src="m1.png" alt="Swipe Left and Right" class="instruction-icon"> <img src="m2.png" alt="Move Left and Right" class="instruction-icon"> </div> </div>
+    
+    <div id="instructionsOverlay" style="display: none;">
+        <div class="instructions">
+            <h2>How to Play</h2>
+            <p>1. Use the arrow keys to move the paddle.</p>
+            <p>2. Break all the bricks to score points.</p>
+            <p>3. Avoid letting the ball fall off the screen!</p>
+            <button id="closeInstructionsButton">Got it!</button>
+        </div>
+    </div>
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

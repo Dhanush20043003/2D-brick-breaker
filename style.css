@@ -1,0 +1,261 @@
+/* General reset for body */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #000; /* Dark background for a gaming effect */
+    color: #000601; /* Default text color */
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-image: url('game.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+/* Center and style headings */
+h2 {
+    text-align: center;
+    font-size: 3em; /* Adjust the font size as needed */
+    font-family: 'Press Start 2P', cursive; /* Use a gaming-style font */
+    color: #1e00ff; /* Gold color for a striking effect */
+    text-shadow: 2px 2px 8px #000; /* Add a shadow for depth */
+    margin: 20px;
+}
+
+/* Add glowing text for scores */
+#curr_score {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: rgb(9, 18, 151); /* Bright cyan */
+    text-shadow: 
+        0 0 10px rgb(98, 0, 255), 
+        0 0 20px #00f, 
+        0 0 30px #0ff, 
+        0 0 40px #0ff;
+    text-transform: uppercase;
+    margin: 10px 0;
+}
+
+#finalScore {
+    color: blue;
+    font-size: 2rem;
+    text-align: center;
+    margin-top: 20px;
+}
+#curr_score {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: blue;
+    text-transform: uppercase;
+    margin: 10px 0;
+}
+
+
+/* Add glow effect to canvas borders */
+#canvas, #canvas1 {
+    border: 2px solid #fff;
+    border-radius: 20px;
+    box-shadow: 0 0 20px #0ff, 0 0 30px #00f, 0 0 40px #0ff;
+    backdrop-filter: blur(5px);
+}
+
+#canvas {
+    padding: 15px;
+    border-radius: 20px;
+    backdrop-filter: blur(3px);
+}
+
+#canvas1 {
+    border: 1px solid rgb(73, 1, 1);
+    border-radius: 20px;
+    margin-top: 15px;
+    display: none;
+    backdrop-filter: blur(3px);
+}
+
+/* Styling for the name input section */
+#startScreen {
+    text-align: center;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 800px;
+    width: 600px;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+input {
+    font-size: 16px;
+    border-radius: 5px;
+    width: 200px;
+    margin-bottom: 20px;
+}
+
+button {
+    background-color: #ff0; /* Bright yellow button */
+    color: #000; /* Contrasting black text */
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    border-radius: 5px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    transform: scale(1.1); /* Enlarge on hover */
+    box-shadow: 
+        0 0 20px #ff0,
+        0 0 30px #ffa500;
+}
+
+/* Additional styling for the game screen */
+#gameScreen {
+    display: none;
+}
+
+/* Instructions overlay styling */
+#instructionsOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(14, 13, 13, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+
+.instructions {
+    background: rgb(13, 178, 49);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Shining text effect for the game title */
+.shining-text {
+    font-size: 2.5rem; /* Slightly larger for emphasis */
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #0ff; /* Bright cyan */
+    text-shadow: 
+        0 0 10px #0ff, /* Glow effect */
+        0 0 20px #0ff, 
+        0 0 30px #00f, 
+        0 0 40px #00f,
+        0 0 50px #0ff;
+}
+#settings {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 100;
+}
+
+#settings-menu, #controls-menu {
+    position: absolute;
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#settings-menu.hidden, #controls-menu.hidden {
+    display: none;
+}
+
+button {
+    padding: 5px 10px;
+    font-size: 14px;
+    cursor: pointer;
+}
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+}
+
+.help-button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.instructions-popup {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.instructions-content {
+    background-color: #fff;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 300px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.close-button {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close-button:hover,
+.close-button:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.instruction-icon {
+    display: block;
+    margin: 10px auto;
+    width: 50px;
+    height: 50px;
+}
